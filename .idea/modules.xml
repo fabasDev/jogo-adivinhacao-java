@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/jogoJava.iml" filepath="$PROJECT_DIR$/jogoJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jogo-adivinhação-java.iml" filepath="$PROJECT_DIR$/jogo-adivinhação-java.iml" />
     </modules>
   </component>
 </project>
